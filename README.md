@@ -14,7 +14,7 @@
 <p>
   <a href="https://keyreckon.com"><img src="art/card-keyreckon.svg" width="49%" alt="Keyreckon: quantum-exposure screening for Bitcoin. 6 address formats, 4 risk statuses, 14 of 14 self-tests passing. Non-custodial, runs in the browser, never asks for private keys."></a>
   <a href="https://atifaslamuk.github.io/atif-aslam-website/#fdash"><img src="art/card-fdash.svg" width="49%" alt="FDASH Terminal: market research and strategy validation. 8 modules, 4 validation tests (random timing, Deflated Sharpe, parameter sweep, walk-forward), 4 asset classes: equities, ETFs, commodities and crypto."></a>
-  <a href="https://github.com/atifaslamuk/atif-aslam-website"><img src="art/card-site.svg" width="98%" alt="atif-aslam-website, version 1.0.0: 5 pages, 4 working tools, a single 140 KB file with fonts included, no outside requests."></a>
+  <a href="https://github.com/atifaslamuk/atif-aslam-website"><img src="art/card-site.svg" width="98%" alt="atif-aslam-website, version 1.1.0: 4 pages, 3 working tools, 13 real product screens from Keyreckon and FDASH, no outside requests."></a>
 </p>
 
 <a href="https://atifaslamuk.github.io/atif-aslam-website/"><img src="art/push.svg" width="100%" alt="git push origin main: Keyreckon, FDASH Terminal and the personal website, shipped. Risk first, then return."></a>
