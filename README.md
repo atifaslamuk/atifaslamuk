@@ -2,8 +2,9 @@
 
 <p align="center">
   <a href="https://atifaslamuk.github.io/atif-aslam-website/"><img src="art/links/btn-site.svg" height="40" alt="Personal website"></a>
-  <a href="https://atifaslamuk.github.io/atif-aslam-website/#keyreckon"><img src="art/links/btn-keyreckon.svg" height="40" alt="Try Keyreckon"></a>
+  <a href="https://keyreckon.com"><img src="art/links/btn-keyreckon.svg" height="40" alt="Try Keyreckon at keyreckon.com"></a>
   <a href="https://atifaslamuk.github.io/atif-aslam-website/#fdash"><img src="art/links/btn-fdash.svg" height="40" alt="Try the FDASH lab"></a>
+  <a href="https://www.linkedin.com/in/atif-aslam-91b52810/"><img src="art/links/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
 </p>
 
 <a href="https://atifaslamuk.github.io/atif-aslam-website/#experience"><img src="art/career.svg" width="100%" alt="Career chart. 2012: Royal Bank of Scotland, Sales Executive, retail banking with AML and KYC. 2014 to 2024: Co-op, Home Claims and Complaints, AML, fraud and regulatory reporting. 2021 onwards: independent trader and market researcher with my own capital. 2025 onwards: founder of Keyreckon and creator of FDASH Terminal."></a>
@@ -11,7 +12,7 @@
 <a href="https://atifaslamuk.github.io/atif-aslam-website/#experience"><img src="art/skills.svg" width="100%" alt="Skills portfolio. Markets: equities, macroeconomics, technical analysis, fundamental analysis, portfolio construction, backtesting. Blockchain: Bitcoin address types, quantum-risk rating, digital asset risk, SHA-256 verification, Ethereum and Solana. Compliance: anti-money laundering, KYC, fraud prevention, anti-bribery, complaints and claims, regulatory reporting. Technology: Python, React, JavaScript, product development."></a>
 
 <p>
-  <a href="https://atifaslamuk.github.io/atif-aslam-website/#keyreckon"><img src="art/card-keyreckon.svg" width="49%" alt="Keyreckon: quantum-exposure screening for Bitcoin. 6 address formats, 4 risk statuses, 14 of 14 self-tests passing. Non-custodial, runs in the browser, never asks for private keys."></a>
+  <a href="https://keyreckon.com"><img src="art/card-keyreckon.svg" width="49%" alt="Keyreckon: quantum-exposure screening for Bitcoin. 6 address formats, 4 risk statuses, 14 of 14 self-tests passing. Non-custodial, runs in the browser, never asks for private keys."></a>
   <a href="https://atifaslamuk.github.io/atif-aslam-website/#fdash"><img src="art/card-fdash.svg" width="49%" alt="FDASH Terminal: market research and strategy validation. 8 modules, 4 validation tests (random timing, Deflated Sharpe, parameter sweep, walk-forward), 4 asset classes: equities, ETFs, commodities and crypto."></a>
   <a href="https://github.com/atifaslamuk/atif-aslam-website"><img src="art/card-site.svg" width="98%" alt="atif-aslam-website, version 1.0.0: 5 pages, 4 working tools, a single 140 KB file with fonts included, no outside requests."></a>
 </p>
