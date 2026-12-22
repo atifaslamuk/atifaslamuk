@@ -1,4 +1,4 @@
-<a href="https://atifaslamuk.github.io/atif-aslam-website/"><img src="art/header.svg" width="100%" alt="Atif Aslam. Founder of Keyreckon, creator of FDASH Terminal, independent trader and market researcher. I build tools that show which Bitcoin a future quantum computer could attack, and test whether a trading strategy has a real edge or was just lucky. 12 years in UK financial services at RBS and Co-op. A portrait drawn in hex digits."></a>
+<a href="https://atifaslamuk.github.io/atif-aslam-website/"><img src="art/header.svg" width="100%" alt="Atif Aslam. Founder of Keyreckon, creator of FDASH Terminal, independent trader and strategist. I build tools that show which Bitcoin a future quantum computer could attack, and test whether a trading strategy has a real edge or was just lucky. 12 years in UK financial services at RBS and Co-op. A portrait drawn in hex digits."></a>
 
 <p align="center">
   <a href="https://atifaslamuk.github.io/atif-aslam-website/"><img src="art/links/btn-site.svg" height="40" alt="Personal website"></a>
